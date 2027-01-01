@@ -1,0 +1,285 @@
+{
+ "updated": "1 Jan 2027, 7:47 PM IST",
+ "items": [
+  {
+   "status": "done",
+   "area": "LinkedIn",
+   "title": "LinkedIn profile set up",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "LinkedIn",
+   "title": "LinkedIn post A is live",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Unstop",
+   "title": "Unstop profile set up",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Builds",
+   "title": "Ductus v1.0.0, v2.0.0 and v2.1.0 released",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Builds",
+   "title": "Text2ERP and exam-prep-engine READMEs polished",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Certificates",
+   "title": "40 study PDFs written",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Library",
+   "title": "Digital library saved to Google Drive",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "DSA WAR eliminator quiz registered",
+   "date": "1 Jan, 8-9 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "The AI Quiz registered",
+   "date": "10 Jan, 7-9 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "Consultrix screening quiz registered",
+   "date": "15 Jan 8 AM to 16 Jan 11:59 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "Gemini Masterclass registered",
+   "date": "17 Jan, 11 AM-1 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "Casecade quiz registered",
+   "date": "17 Jan 8 AM to 18 Jan 11:59 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "HackForTomorrow registered",
+   "date": "18-20 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "AgentX assessment registered",
+   "date": "28 Jan, 9 AM-9:10 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "HireXt DSA Dangal registered",
+   "date": "30 Jan, all day"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "Attention Economy essay registered",
+   "date": "Due 31 Jan, 11:59 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "National Business Case Championship registered",
+   "date": "Due 31 Jan, 11:59 PM"
+  },
+  {
+   "status": "done",
+   "area": "Events",
+   "title": "Research with AI Masterclass registered",
+   "date": "31 Jan, 11 AM-1 PM"
+  },
+  {
+   "status": "in_progress",
+   "area": "Builds",
+   "title": "Cinematic 3D launch films for the 3 projects"
+  },
+  {
+   "status": "in_progress",
+   "area": "LinkedIn",
+   "title": "LinkedIn project posts with video"
+  },
+  {
+   "status": "in_progress",
+   "area": "LinkedIn",
+   "title": "LinkedIn polish pass"
+  },
+  {
+   "status": "in_progress",
+   "area": "Builds",
+   "title": "Ductus 2.1.1 fix"
+  },
+  {
+   "status": "done",
+   "area": "Certificates",
+   "title": "Cisco, HubSpot and Semrush study PDFs written"
+  },
+  {
+   "status": "in_progress",
+   "area": "Unstop",
+   "title": "Unstop education switch to Uttaranchal BCA, plus 5 registrations"
+  }
+ ],
+ "deadlines": [
+  {
+   "sort": "2027-01-01T20:00",
+   "when": "1 Jan, 8-9 PM",
+   "what": "DSA WAR eliminator quiz",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-02T19:00",
+   "when": "2 Jan, 7 PM",
+   "what": "LinkedIn post: Text2ERP with launch film",
+   "who": "Me",
+   "state": "Scheduled"
+  },
+  {
+   "sort": "2027-01-03T18:00",
+   "when": "3 Jan, 6 PM",
+   "what": "Prompt Quest closes",
+   "who": "Me",
+   "state": "To register"
+  },
+  {
+   "sort": "2027-01-03T19:00",
+   "when": "3 Jan, 7 PM",
+   "what": "LinkedIn post: BITS Pilani",
+   "who": "Me",
+   "state": "Scheduled"
+  },
+  {
+   "sort": "2027-01-03T23:59",
+   "when": "3 Jan",
+   "what": "Prompt to Prototype Hackathon closes",
+   "who": "Me",
+   "state": "To register"
+  },
+  {
+   "sort": "2027-01-04T19:00",
+   "when": "4 Jan, 7 PM",
+   "what": "LinkedIn post: Ductus with launch film",
+   "who": "Me",
+   "state": "Planned"
+  },
+  {
+   "sort": "2027-01-05T19:00",
+   "when": "5 Jan, 7 PM",
+   "what": "LinkedIn post: exam-prep-engine with launch film",
+   "who": "Me",
+   "state": "Planned"
+  },
+  {
+   "sort": "2027-01-06T10:00",
+   "when": "6 Jan, 10 AM",
+   "what": "AI Quest quiz",
+   "who": "Me",
+   "state": "To register"
+  },
+  {
+   "sort": "2027-01-10T19:00",
+   "when": "10 Jan, 7-9 PM",
+   "what": "The AI Quiz",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-13T00:00",
+   "when": "13 Jan, 12 AM",
+   "what": "Neural Quest registration closes",
+   "who": "Me",
+   "state": "To register"
+  },
+  {
+   "sort": "2027-01-13T23:59",
+   "when": "13 Jan, 11:59 PM",
+   "what": "Viabig idea PDF due",
+   "who": "Me",
+   "state": "To register"
+  },
+  {
+   "sort": "2027-01-15T08:00",
+   "when": "15 Jan, 8 AM",
+   "what": "Consultrix screening quiz opens",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-17T08:00",
+   "when": "17 Jan, 8 AM",
+   "what": "Casecade quiz opens",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-17T11:00",
+   "when": "17 Jan, 11 AM-1 PM",
+   "what": "Gemini Masterclass",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-18T12:00",
+   "when": "18 Jan, 12 PM",
+   "what": "HackForTomorrow idea PDF window opens",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-20T12:01",
+   "when": "20 Jan, 12:01 PM",
+   "what": "HackForTomorrow idea PDF closes",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-28T09:00",
+   "when": "28 Jan, 9 AM-9:10 PM",
+   "what": "AgentX assessment",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-30T00:00",
+   "when": "30 Jan, all day",
+   "what": "HireXt DSA Dangal",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-31T11:00",
+   "when": "31 Jan, 11 AM-1 PM",
+   "what": "Research with AI Masterclass",
+   "who": "You",
+   "state": "Registered"
+  },
+  {
+   "sort": "2027-01-31T23:59",
+   "when": "31 Jan, 11:59 PM",
+   "what": "Attention Economy essay and National Business Case Championship due",
+   "who": "You",
+   "state": "Registered"
+  }
+ ]
+}

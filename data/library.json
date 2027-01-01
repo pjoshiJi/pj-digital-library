@@ -1,0 +1,697 @@
+{
+ "updated": "1 Jan 2027, 7:47 PM IST",
+ "driveFolder": "https://drive.google.com/drive/folders/1bOfWEYAhX6tsjjkByfa1VNEzJY__QiUA",
+ "driveFolders": {
+  "certifications": "https://drive.google.com/drive/folders/11F1TYaOUtSOwzuSVVpzrU-ehNgpI4PZC",
+  "builds": "https://drive.google.com/drive/folders/1AG0j4l_EbNAN2aRsvFCrSDOAOR0s6aIJ",
+  "earned": "https://drive.google.com/drive/folders/1cuo7gVE8FZCv3UzNi1zVXdV06Y3zH3br"
+ },
+ "totals": {
+  "masterList": 1549,
+  "coveredByStudyPdfs": 1329,
+  "comingProviders": {},
+  "eventCerts": 220
+ },
+ "study": [
+  {
+   "file": "unstop-devpost-prep.pdf",
+   "path": "certifications/unstop-devpost-events/unstop-devpost-prep.pdf",
+   "title": "Unstop and Devpost events",
+   "pages": 36,
+   "certs": 220,
+   "note": "participation certificates from hackathons, quizzes and events",
+   "drive": "https://drive.google.com/file/d/1SGSsUQ-6PzR6RJG-17HCBt5SHzsepEXS/view",
+   "kind": "study"
+  },
+  {
+   "file": "salesforce-trailhead.pdf",
+   "path": "certifications/salesforce-trailhead/salesforce-trailhead.pdf",
+   "title": "Salesforce Trailhead",
+   "pages": 69,
+   "certs": 176,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/13ljM7AOIfob8cDxoas2-xDzmvoNNcBmh/view",
+   "kind": "study"
+  },
+  {
+   "file": "microsoft-learn.pdf",
+   "path": "certifications/microsoft-learn/microsoft-learn.pdf",
+   "title": "Microsoft Learn",
+   "pages": 80,
+   "certs": 161,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1vSMHDEZBn8-OVJbJ_Qy-E_PIrpcgyprN/view",
+   "kind": "study"
+  },
+  {
+   "file": "saylor-academy-part1.pdf",
+   "path": "certifications/saylor-academy/saylor-academy-part1.pdf",
+   "title": "Saylor Academy, part 1 of 4",
+   "pages": 21,
+   "certs": 161,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1CXY4nQVaoIm0XjTRem-R1S2XfLHEG71C/view",
+   "kind": "study"
+  },
+  {
+   "file": "saylor-academy-part2.pdf",
+   "path": "certifications/saylor-academy/saylor-academy-part2.pdf",
+   "title": "Saylor Academy, part 2 of 4",
+   "pages": 16,
+   "certs": 161,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1HtLT34AdEjH8iSXMkbjt-qe6JlLchGFS/view",
+   "kind": "study"
+  },
+  {
+   "file": "saylor-academy-part3.pdf",
+   "path": "certifications/saylor-academy/saylor-academy-part3.pdf",
+   "title": "Saylor Academy, part 3 of 4",
+   "pages": 12,
+   "certs": 161,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1j5rGio1ydvzTi0B7wQ08Lo-rylJtelDY/view",
+   "kind": "study"
+  },
+  {
+   "file": "saylor-academy-part4.pdf",
+   "path": "certifications/saylor-academy/saylor-academy-part4.pdf",
+   "title": "Saylor Academy, part 4 of 4",
+   "pages": 15,
+   "certs": 161,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1gJeQoQqI0SvF1Ot3YAZbk4xhOLVZvjZy/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part1.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part1.pdf",
+   "title": "Google Cloud Skills Boost, part 1 of 6",
+   "pages": 24,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/12iSZ_vvVZWsnMeAIX14tzl7qJEX9Kica/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part2.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part2.pdf",
+   "title": "Google Cloud Skills Boost, part 2 of 6",
+   "pages": 18,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1W3pSyMOHOtUEoHewDUYRzognMlOovUkh/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part3.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part3.pdf",
+   "title": "Google Cloud Skills Boost, part 3 of 6",
+   "pages": 25,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1Do_3d1_K6OJuuHbMc2sWuW8UGUH-LFEx/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part4.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part4.pdf",
+   "title": "Google Cloud Skills Boost, part 4 of 6",
+   "pages": 28,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1J8_MPU4PqxDodj_WsBgXAo6H88fwIdUc/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part5.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part5.pdf",
+   "title": "Google Cloud Skills Boost, part 5 of 6",
+   "pages": 32,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1sg9LhE1iAJzQl9O2q8HzXDzgC09nC4RS/view",
+   "kind": "study"
+  },
+  {
+   "file": "google-cloud-skills-boost-part6.pdf",
+   "path": "certifications/google-cloud-skills-boost/google-cloud-skills-boost-part6.pdf",
+   "title": "Google Cloud Skills Boost, part 6 of 6",
+   "pages": 21,
+   "certs": 133,
+   "note": "provider total",
+   "drive": "https://drive.google.com/file/d/1LvDEDYJpH_7TfbtmUhCIdWuDwkywcMc7/view",
+   "kind": "study"
+  },
+  {
+   "file": "forage.pdf",
+   "path": "certifications/forage/forage.pdf",
+   "title": "Forage",
+   "pages": 24,
+   "certs": 74,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/14SwsV3oJfXfeuPl_IoQ1-EyiPYVveG_A/view",
+   "kind": "study"
+  },
+  {
+   "file": "neo4j-graphacademy.pdf",
+   "path": "certifications/neo4j-graphacademy/neo4j-graphacademy.pdf",
+   "title": "Neo4j GraphAcademy",
+   "pages": 29,
+   "certs": 68,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1mDwi17du_vCdNQAz8O_1ttMS6HWfa5tH/view",
+   "kind": "study"
+  },
+  {
+   "file": "aws-skill-builder-educate.pdf",
+   "path": "certifications/aws/aws-skill-builder-educate.pdf",
+   "title": "AWS Skill Builder and AWS Educate",
+   "pages": 22,
+   "certs": 48,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1ZzMqflN1zuwzbowclbN_1bjm_ZvnZ2qn/view",
+   "kind": "study"
+  },
+  {
+   "file": "ibm-skillsbuild.pdf",
+   "path": "certifications/ibm-skillsbuild/ibm-skillsbuild.pdf",
+   "title": "IBM SkillsBuild",
+   "pages": 39,
+   "certs": 47,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1shJfTuXx-RrZKJV_ECMlDpmmA9xhOPtL/view",
+   "kind": "study"
+  },
+  {
+   "file": "scaler-topics.pdf",
+   "path": "certifications/scaler-topics/scaler-topics.pdf",
+   "title": "Scaler Topics",
+   "pages": 46,
+   "certs": 44,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1drj686bzSTbObbtLPb2NWCzuCCmL0Sp7/view",
+   "kind": "study"
+  },
+  {
+   "file": "cognitive-class.pdf",
+   "path": "certifications/cognitive-class/cognitive-class.pdf",
+   "title": "Cognitive Class",
+   "pages": 34,
+   "certs": 43,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1P9PV61-MJsgk9HBBuqD3Oi9ujRWK9QZt/view",
+   "kind": "study"
+  },
+  {
+   "file": "mongodb-university.pdf",
+   "path": "certifications/mongodb-university/mongodb-university.pdf",
+   "title": "MongoDB University",
+   "pages": 22,
+   "certs": 40,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1kviovvCqxL8JHVVNhdj9sX6WBsEDCUhZ/view",
+   "kind": "study"
+  },
+  {
+   "file": "github-skills.pdf",
+   "path": "certifications/github-skills/github-skills.pdf",
+   "title": "GitHub Skills",
+   "pages": 40,
+   "certs": 36,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1UizhQE6Yi23XlEYEbIOI5xkx3h8tKrqd/view",
+   "kind": "study"
+  },
+  {
+   "file": "simplilearn-skillup.pdf",
+   "path": "certifications/simplilearn-skillup/simplilearn-skillup.pdf",
+   "title": "Simplilearn SkillUp",
+   "pages": 42,
+   "certs": 36,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1ay1BLQNTZEnzJlu5TQqkUbkgYu_cOMoX/view",
+   "kind": "study"
+  },
+  {
+   "file": "hubspot-semrush.pdf",
+   "path": "certifications/hubspot-semrush/hubspot-semrush.pdf",
+   "title": "HubSpot Academy and Semrush Academy",
+   "pages": 53,
+   "certs": 28,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1QCksa6gLYXcVaGbau9Tpc5NbpLtS-EhL/view",
+   "kind": "study"
+  },
+  {
+   "file": "anthropic-academy.pdf",
+   "path": "certifications/anthropic-academy/anthropic-academy.pdf",
+   "title": "Anthropic Academy",
+   "pages": 34,
+   "certs": 27,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/16gYRq_H66sowkDxRYH5h2dPwA1PQ2I1Y/view",
+   "kind": "study"
+  },
+  {
+   "file": "linux-foundation.pdf",
+   "path": "certifications/linux-foundation/linux-foundation.pdf",
+   "title": "Linux Foundation",
+   "pages": 33,
+   "certs": 26,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1FplR-NcVeSHMCcHwwaSVBJryp2lIfnbZ/view",
+   "kind": "study"
+  },
+  {
+   "file": "sololearn.pdf",
+   "path": "certifications/sololearn/sololearn.pdf",
+   "title": "Sololearn",
+   "pages": 31,
+   "certs": 26,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1cz6JGLV7QQfXVYlRvlsqPRUJgWRkz_BH/view",
+   "kind": "study"
+  },
+  {
+   "file": "cisco-netacad.pdf",
+   "path": "certifications/cisco/cisco-netacad.pdf",
+   "title": "Cisco Networking Academy",
+   "pages": 39,
+   "certs": 24,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1gtCqq4pLLYNkzx3V-oNZFbGady2e4W_D/view",
+   "kind": "study"
+  },
+  {
+   "file": "hackerrank.pdf",
+   "path": "certifications/hackerrank/hackerrank.pdf",
+   "title": "HackerRank",
+   "pages": 82,
+   "certs": 24,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1eqy4YPdmm2dS8RKl4ThBco44j6prCQTb/view",
+   "kind": "study"
+  },
+  {
+   "file": "dataiku-helsinki-dbt-confluent-knime-gemini.pdf",
+   "path": "certifications/dataiku-helsinki-dbt-confluent-knime/dataiku-helsinki-dbt-confluent-knime-gemini.pdf",
+   "title": "Dataiku, Helsinki, dbt, Confluent, KNIME, Google for Education",
+   "pages": 64,
+   "certs": 16,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1VyBX4xDcoj0MM_IRhhc0FVskq-AnLRHX/view",
+   "kind": "study"
+  },
+  {
+   "file": "geeksforgeeks.pdf",
+   "path": "certifications/geeksforgeeks/geeksforgeeks.pdf",
+   "title": "GeeksforGeeks",
+   "pages": 45,
+   "certs": 15,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/10jipMnEr0SLEb5k3w-nVD3VUEhx-tToO/view",
+   "kind": "study"
+  },
+  {
+   "file": "kaggle-learn.pdf",
+   "path": "certifications/kaggle-learn/kaggle-learn.pdf",
+   "title": "Kaggle Learn",
+   "pages": 32,
+   "certs": 15,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1xlhi8It4LATF2ppwLMBnOihZh4E8IqsA/view",
+   "kind": "study"
+  },
+  {
+   "file": "openai-academy.pdf",
+   "path": "certifications/openai-academy/openai-academy.pdf",
+   "title": "OpenAI Academy",
+   "pages": 19,
+   "certs": 14,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1Wnhd12eT5K1yDgfXaIC39z5YEt5xgvDQ/view",
+   "kind": "study"
+  },
+  {
+   "file": "cs50-edx.pdf",
+   "path": "certifications/cs50/cs50-edx.pdf",
+   "title": "Harvard CS50 (edX)",
+   "pages": 28,
+   "certs": 10,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1j2YJqGZHyuX4Qrl7Xr1H-C5K_yyXCSRG/view",
+   "kind": "study"
+  },
+  {
+   "file": "freecodecamp.pdf",
+   "path": "certifications/freecodecamp/freecodecamp.pdf",
+   "title": "freeCodeCamp",
+   "pages": 63,
+   "certs": 9,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1gx4chJ8pJgiMwjbW_ZSuUuPoQijYqeRS/view",
+   "kind": "study"
+  },
+  {
+   "file": "hugging-face.pdf",
+   "path": "certifications/hugging-face/hugging-face.pdf",
+   "title": "Hugging Face Learn",
+   "pages": 33,
+   "certs": 6,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/19lBQG2D9G0uYT7V8UeGcmepCYdm32ZQX/view",
+   "kind": "study"
+  },
+  {
+   "file": "snowflake.pdf",
+   "path": "certifications/snowflake/snowflake.pdf",
+   "title": "Snowflake",
+   "pages": 15,
+   "certs": 6,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1ryoM6KGMNbhWHC7aF7mZ1Gh6Ie00Hcfa/view",
+   "kind": "study"
+  },
+  {
+   "file": "oracle.pdf",
+   "path": "certifications/oracle/oracle.pdf",
+   "title": "Oracle",
+   "pages": 14,
+   "certs": 5,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1TUNlniY1ICFEVFYhkpf26t18RTCXFzVw/view",
+   "kind": "study"
+  },
+  {
+   "file": "other-small-providers.pdf",
+   "path": "certifications/small-providers/other-small-providers.pdf",
+   "title": "Small providers: Google for Education, Elements of AI, YUVA AI for ALL, NVIDIA DLI",
+   "pages": 17,
+   "certs": 5,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1Rh1g7eplFvCn92iXhEpCKu0HJPjOYBn-/view",
+   "kind": "study"
+  },
+  {
+   "file": "databricks.pdf",
+   "path": "certifications/databricks/databricks.pdf",
+   "title": "Databricks",
+   "pages": 11,
+   "certs": 3,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1-hL8brvgx02mc6k9D2tWjsPosPK_zHLo/view",
+   "kind": "study"
+  },
+  {
+   "file": "postman.pdf",
+   "path": "certifications/postman/postman.pdf",
+   "title": "Postman Academy",
+   "pages": 12,
+   "certs": 3,
+   "note": "",
+   "drive": "https://drive.google.com/file/d/1Xa284zsaPMOuYkF4y7ucq8av8iRTNf0N/view",
+   "kind": "study"
+  }
+ ],
+ "builds": [
+  {
+   "file": "ductus-README.pdf",
+   "path": "builds/ductus-README.pdf",
+   "title": "Ductus README",
+   "group": "Ductus",
+   "pages": 14,
+   "drive": "https://drive.google.com/file/d/1qSx6796tobEeI0x6OQucUoWKbCefweI0/view",
+   "kind": "build"
+  },
+  {
+   "file": "ductus-release-v2.1.0-notes.pdf",
+   "path": "builds/ductus-release-v2.1.0-notes.pdf",
+   "title": "Ductus v2.1.0 release notes",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1tBEIbxiIwy8YuZX7jhd11NKr3FjYDDuo/view",
+   "kind": "build"
+  },
+  {
+   "file": "notes.pdf",
+   "path": "builds/ductus-samples/notes.pdf",
+   "title": "Ductus sample: notes page",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1PxLIiDEYjczidzhOKlWGfEealrjN_wgp/view",
+   "kind": "build"
+  },
+  {
+   "file": "maths.pdf",
+   "path": "builds/ductus-samples/maths.pdf",
+   "title": "Ductus sample: maths page",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1hOueX6sWHhFMbZNZUHkPILFSqXN674T4/view",
+   "kind": "build"
+  },
+  {
+   "file": "defs_slant.pdf",
+   "path": "builds/ductus-samples/defs_slant.pdf",
+   "title": "Ductus sample: definitions, slanted",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1xJGnmDfTwJA1JeUUZS2w9isB_A8aY3Le/view",
+   "kind": "build"
+  },
+  {
+   "file": "defs_flat_slant.pdf",
+   "path": "builds/ductus-samples/defs_flat_slant.pdf",
+   "title": "Ductus sample: definitions, flat slant",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1je68fgzU-RcFDp0Lvj0DzW0fLN8GIEv8/view",
+   "kind": "build"
+  },
+  {
+   "file": "line_slant24.pdf",
+   "path": "builds/ductus-samples/line_slant24.pdf",
+   "title": "Ductus sample: single line at 24 degrees",
+   "group": "Ductus",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/17mLeQrXJV60C-3qbakSYtlp7dyasMzFs/view",
+   "kind": "build"
+  },
+  {
+   "file": "text2erp-README.pdf",
+   "path": "builds/text2erp-README.pdf",
+   "title": "Text2ERP README",
+   "group": "Text2ERP",
+   "pages": 10,
+   "drive": "https://drive.google.com/file/d/1UDupPsvltmbaAMGC1FqNJCjuXmkTUt5B/view",
+   "kind": "build"
+  },
+  {
+   "file": "text2erp-deck.pdf",
+   "path": "builds/text2erp-deck.pdf",
+   "title": "Text2ERP deck",
+   "group": "Text2ERP",
+   "pages": 8,
+   "drive": "https://drive.google.com/file/d/1t7qLnTtj5QpHYGs1G1kkgtoVD2KGcoJY/view",
+   "kind": "build"
+  },
+  {
+   "file": "exam-prep-engine-README.pdf",
+   "path": "builds/exam-prep-engine-README.pdf",
+   "title": "exam-prep-engine README",
+   "group": "exam-prep-engine",
+   "pages": 4,
+   "drive": "https://drive.google.com/file/d/1grrRcRYxbD0SNELw1arEEcFZAbJBgowj/view",
+   "kind": "build"
+  },
+  {
+   "file": "Prep_Kit.pdf",
+   "path": "builds/exam-prep-engine-demo/Prep_Kit.pdf",
+   "title": "exam-prep-engine demo: Prep Kit",
+   "group": "exam-prep-engine",
+   "pages": 17,
+   "drive": "https://drive.google.com/file/d/1WqAD155Yl41kPfmFdd7XvbaNz8kapR36/view",
+   "kind": "build"
+  },
+  {
+   "file": "Mock_Paper.pdf",
+   "path": "builds/exam-prep-engine-demo/Mock_Paper.pdf",
+   "title": "exam-prep-engine demo: Mock Paper",
+   "group": "exam-prep-engine",
+   "pages": 6,
+   "drive": "https://drive.google.com/file/d/1Q9OLxndKqozMBKXnhBt-EO0_GAyGnCGo/view",
+   "kind": "build"
+  },
+  {
+   "file": "Priority_Questions.pdf",
+   "path": "builds/exam-prep-engine-demo/Priority_Questions.pdf",
+   "title": "exam-prep-engine demo: Priority Questions",
+   "group": "exam-prep-engine",
+   "pages": 3,
+   "drive": "https://drive.google.com/file/d/1KrGjS54wHG1VB8seKFU-K2X5l7REDpwo/view",
+   "kind": "build"
+  },
+  {
+   "file": "Rapid_Revision.pdf",
+   "path": "builds/exam-prep-engine-demo/Rapid_Revision.pdf",
+   "title": "exam-prep-engine demo: Rapid Revision",
+   "group": "exam-prep-engine",
+   "pages": 3,
+   "drive": "https://drive.google.com/file/d/1Y9qHDju5vY-xljMvtvXWDZaJ9VvRcsjD/view",
+   "kind": "build"
+  },
+  {
+   "file": "Formula_Sheet.pdf",
+   "path": "builds/exam-prep-engine-demo/Formula_Sheet.pdf",
+   "title": "exam-prep-engine demo: Formula Sheet",
+   "group": "exam-prep-engine",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/19LPQES09FCe1JeIq6o3GwdCA8_NRYYju/view",
+   "kind": "build"
+  },
+  {
+   "file": "BITS_WP_Exam_Notes_Tables.pdf",
+   "path": "builds/exam-notes/BITS_WP_Exam_Notes_Tables.pdf",
+   "title": "BITS Writing Practice exam notes and tables",
+   "group": "Exam notes",
+   "pages": 18,
+   "drive": "https://drive.google.com/file/d/1B0DBdPbn3Wxsw1901fjrHKIiHqs_czZL/view",
+   "kind": "build"
+  },
+  {
+   "file": "BITS_CS_Solved_Sample_Paper_and_Crash_Sheet.pdf",
+   "path": "builds/exam-notes/BITS_CS_Solved_Sample_Paper_and_Crash_Sheet.pdf",
+   "title": "BITS Computing Systems solved sample paper and crash sheet",
+   "group": "Exam notes",
+   "pages": 20,
+   "drive": "https://drive.google.com/file/d/1PLo6TcXQHI595Qag6uFKx_XERK_iPhsj/view",
+   "kind": "build"
+  },
+  {
+   "file": "Full_Exam_Prep_Kit.pdf",
+   "path": "builds/exam-notes/Full_Exam_Prep_Kit.pdf",
+   "title": "UGC NET Psychology exam prep kit",
+   "group": "Exam notes",
+   "pages": 24,
+   "drive": "https://drive.google.com/file/d/1twsRUBFCfFe4cpsd-Qe_x7qiy1d1qUPz/view",
+   "kind": "build"
+  },
+  {
+   "file": "Predicted_Mock_Paper_and_Solutions.pdf",
+   "path": "builds/exam-notes/Predicted_Mock_Paper_and_Solutions.pdf",
+   "title": "UGC NET Psychology predicted mock paper and solutions",
+   "group": "Exam notes",
+   "pages": 19,
+   "drive": "https://drive.google.com/file/d/1xel-se28YljIikX99So0kmPimLsy4hAY/view",
+   "kind": "build"
+  },
+  {
+   "file": "certificate-plan-top100.pdf",
+   "path": "builds/certificate-plan-top100.pdf",
+   "title": "Certificate plan: top 100",
+   "group": "Certificates",
+   "pages": 13,
+   "drive": "https://drive.google.com/file/d/15AYL2h7lXxrLVZaso4aKKEo7DD6iyeli/view",
+   "kind": "build"
+  }
+ ],
+ "earned": [
+  {
+   "file": "adaption-dataset-challenge.pdf",
+   "path": "certificates-earned/adaption-dataset-challenge.pdf",
+   "title": "Adaption Dataset Challenge",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1oVP2Lf-CTi0WPr5z6jKbOVHiOrWEySRC/view",
+   "kind": "earned"
+  },
+  {
+   "file": "android-ignition.pdf",
+   "path": "certificates-earned/android-ignition.pdf",
+   "title": "Android Ignition",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/151P4_uDMRmXhz90houiBhQA4YtVavvDR/view",
+   "kind": "earned"
+  },
+  {
+   "file": "bad-ideas-only.pdf",
+   "path": "certificates-earned/bad-ideas-only.pdf",
+   "title": "Bad Ideas Only",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1mSRU1xIrG1N7D-e6Zf7ODoqS0kUY70u5/view",
+   "kind": "earned"
+  },
+  {
+   "file": "dry-run-dsa-challenge.pdf",
+   "path": "certificates-earned/dry-run-dsa-challenge.pdf",
+   "title": "Dry Run DSA Challenge",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1T1asW43l0IxKskGsFJzmsTAQk3OLtFT3/view",
+   "kind": "earned"
+  },
+  {
+   "file": "hack-for-good-open-innovation-hackathon.pdf",
+   "path": "certificates-earned/hack-for-good-open-innovation-hackathon.pdf",
+   "title": "Hack For Good Open Innovation Hackathon",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1mX4u8EylxWSX_UnRfc8wYcC5tUHyxbou/view",
+   "kind": "earned"
+  },
+  {
+   "file": "nexathon-next-gen-hackathon.pdf",
+   "path": "certificates-earned/nexathon-next-gen-hackathon.pdf",
+   "title": "Nexathon Next Gen Hackathon",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1y1lukKQ34YD6ZeRH9m85Czq7wDMNgRnw/view",
+   "kind": "earned"
+  },
+  {
+   "file": "parallax-hackathon-2026.pdf",
+   "path": "certificates-earned/parallax-hackathon-2026.pdf",
+   "title": "Parallax Hackathon 2026",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/16YmTDSNP-efcRN7E5ntd9e6ieF8l8PRg/view",
+   "kind": "earned"
+  },
+  {
+   "file": "promptwars-x-nexora.pdf",
+   "path": "certificates-earned/promptwars-x-nexora.pdf",
+   "title": "Promptwars X Nexora",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1JO89o-qQVvnaghZrMPyEAGQ6KmJCgjc4/view",
+   "kind": "earned"
+  },
+  {
+   "file": "protocol-03-national-level-hackathon-1.pdf",
+   "path": "certificates-earned/protocol-03-national-level-hackathon-1.pdf",
+   "title": "Protocol 03 National Level Hackathon 1",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1zMilstS9LraoeFQnwZKVZy6gYy1vrvx_/view",
+   "kind": "earned"
+  },
+  {
+   "file": "protocol-03-national-level-hackathon-2.pdf",
+   "path": "certificates-earned/protocol-03-national-level-hackathon-2.pdf",
+   "title": "Protocol 03 National Level Hackathon 2",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1ZzR54QSsyjMZ2PyOHMXp_iqbpJeIKT7r/view",
+   "kind": "earned"
+  },
+  {
+   "file": "rack-it-up-2026.pdf",
+   "path": "certificates-earned/rack-it-up-2026.pdf",
+   "title": "Rack It Up 2026",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/11ZC1Qx7O112lNqu5h2ZA7SFldQwOOzio/view",
+   "kind": "earned"
+  },
+  {
+   "file": "stem2connect-ai-hackathon.pdf",
+   "path": "certificates-earned/stem2connect-ai-hackathon.pdf",
+   "title": "Stem2Connect AI Hackathon",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1YwqTG4JSixSBwem1gtmM2rONNRObh47I/view",
+   "kind": "earned"
+  }
+ ]
+}
