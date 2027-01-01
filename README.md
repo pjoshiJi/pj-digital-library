@@ -4,13 +4,13 @@ This is where I keep the study guides for free certificates, the docs and sample
 
 ![Library grid](docs/screenshots/library-grid.png)
 
-Right now there are 72 PDFs: 40 study guides, 20 build docs and samples, and 12 earned certificates. The study guides cover 1,329 of the 1,549 free certificates on my list. The Unstop and Devpost guide covers another 220 participation certificates from hackathons, quizzes and events.
+Right now there are 73 PDFs: 40 study guides, 20 build docs and samples, and 13 earned certificates. The study guides cover 1,329 of the 1,556 free certificates on my list. The Unstop and Devpost guide covers another 227 participation certificates from hackathons, quizzes and events.
 
 ## Certificate study guides
 
 | Guide | Certificates | Pages | PDF |
 |---|---:|---:|---|
-| Unstop and Devpost events | 220 | 36 | [unstop-devpost-prep.pdf](certifications/unstop-devpost-events/unstop-devpost-prep.pdf) |
+| Unstop and Devpost events | 227 | 36 | [unstop-devpost-prep.pdf](certifications/unstop-devpost-events/unstop-devpost-prep.pdf) |
 | Salesforce Trailhead | 176 | 69 | [salesforce-trailhead.pdf](certifications/salesforce-trailhead/salesforce-trailhead.pdf) |
 | Microsoft Learn | 161 | 80 | [microsoft-learn.pdf](certifications/microsoft-learn/microsoft-learn.pdf) |
 | Saylor Academy, part 1 of 4 | 161 (provider total) | 21 | [saylor-academy-part1.pdf](certifications/saylor-academy/saylor-academy-part1.pdf) |
@@ -83,6 +83,7 @@ Right now there are 72 PDFs: 40 study guides, 20 build docs and samples, and 12 
 | Adaption Dataset Challenge | [adaption-dataset-challenge.pdf](certificates-earned/adaption-dataset-challenge.pdf) |
 | Android Ignition | [android-ignition.pdf](certificates-earned/android-ignition.pdf) |
 | Bad Ideas Only | [bad-ideas-only.pdf](certificates-earned/bad-ideas-only.pdf) |
+| Build Your First AI App Hackathon | [build-your-first-ai-app-hackathon.pdf](certificates-earned/build-your-first-ai-app-hackathon.pdf) |
 | Dry Run DSA Challenge | [dry-run-dsa-challenge.pdf](certificates-earned/dry-run-dsa-challenge.pdf) |
 | Hack For Good Open Innovation Hackathon | [hack-for-good-open-innovation-hackathon.pdf](certificates-earned/hack-for-good-open-innovation-hackathon.pdf) |
 | Nexathon Next Gen Hackathon | [nexathon-next-gen-hackathon.pdf](certificates-earned/nexathon-next-gen-hackathon.pdf) |

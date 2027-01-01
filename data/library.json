@@ -1,5 +1,5 @@
 {
- "updated": "1 Jan 2027, 7:47 PM IST",
+ "updated": "1 Jan 2027, 11:35 PM IST",
  "driveFolder": "https://drive.google.com/drive/folders/1bOfWEYAhX6tsjjkByfa1VNEzJY__QiUA",
  "driveFolders": {
   "certifications": "https://drive.google.com/drive/folders/11F1TYaOUtSOwzuSVVpzrU-ehNgpI4PZC",
@@ -7,10 +7,10 @@
   "earned": "https://drive.google.com/drive/folders/1cuo7gVE8FZCv3UzNi1zVXdV06Y3zH3br"
  },
  "totals": {
-  "masterList": 1549,
+  "masterList": 1556,
   "coveredByStudyPdfs": 1329,
   "comingProviders": {},
-  "eventCerts": 220
+  "eventCerts": 227
  },
  "study": [
   {
@@ -18,7 +18,7 @@
    "path": "certifications/unstop-devpost-events/unstop-devpost-prep.pdf",
    "title": "Unstop and Devpost events",
    "pages": 36,
-   "certs": 220,
+   "certs": 227,
    "note": "participation certificates from hackathons, quizzes and events",
    "drive": "https://drive.google.com/file/d/1SGSsUQ-6PzR6RJG-17HCBt5SHzsepEXS/view",
    "kind": "study"
@@ -619,6 +619,14 @@
    "title": "Bad Ideas Only",
    "pages": 1,
    "drive": "https://drive.google.com/file/d/1mSRU1xIrG1N7D-e6Zf7ODoqS0kUY70u5/view",
+   "kind": "earned"
+  },
+  {
+   "file": "build-your-first-ai-app-hackathon.pdf",
+   "path": "certificates-earned/build-your-first-ai-app-hackathon.pdf",
+   "title": "Build Your First AI App Hackathon",
+   "pages": 1,
+   "drive": "https://drive.google.com/file/d/1p2IgTl9aG6kVAefBDm-p2oFEXpp8bS-Z/view",
    "kind": "earned"
   },
   {

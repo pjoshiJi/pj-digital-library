@@ -1,5 +1,5 @@
 {
- "updated": "1 Jan 2027, 7:47 PM IST",
+ "updated": "1 Jan 2027, 11:35 PM IST",
  "items": [
   {
    "status": "done",
@@ -138,16 +138,21 @@
    "status": "in_progress",
    "area": "Unstop",
    "title": "Unstop education switch to Uttaranchal BCA, plus 5 registrations"
+  },
+  {
+   "status": "done",
+   "area": "Certificates",
+   "title": "Build Your First AI App Hackathon certificate earned",
+   "date": "1 Jan"
+  },
+  {
+   "status": "done",
+   "area": "Certificates",
+   "title": "New free certificate sources added",
+   "date": "1 Jan"
   }
  ],
  "deadlines": [
-  {
-   "sort": "2027-01-01T20:00",
-   "when": "1 Jan, 8-9 PM",
-   "what": "DSA WAR eliminator quiz",
-   "who": "You",
-   "state": "Registered"
-  },
   {
    "sort": "2027-01-02T19:00",
    "when": "2 Jan, 7 PM",
@@ -266,6 +271,13 @@
    "what": "HireXt DSA Dangal",
    "who": "You",
    "state": "Registered"
+  },
+  {
+   "sort": "2027-01-30T23:59",
+   "when": "30 Jan, 11:59 PM",
+   "what": "Hack On-Line 2027 registration closes",
+   "who": "Me",
+   "state": "To register"
   },
   {
    "sort": "2027-01-31T11:00",
